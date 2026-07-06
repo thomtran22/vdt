@@ -1,0 +1,41 @@
+
+# 1. OS & System Files
+.DS_Store
+Thumbs.db
+*.tmp
+*.bak
+
+# 2. IDE & Editors Metadata
+.idea/
+.vscode/
+*.iml
+*.sublime-project
+*.sublime-workspace
+
+# 3. Uploads & Database Volumes (DO NOT push uploaded documents and DB data)
+/uploads/
+/docker/mysql_data/
+/docker/uploads_data/
+mysql_data/
+uploads_data/
+
+# 4. Java Backend Build Files
+backend/.gradle/
+backend/build/
+backend/out/
+backend/bin/
+backend/.settings/
+backend/.project
+backend/.classpath
+
+# 5. ReactJS Frontend Build & Dependencies
+frontend/node_modules/
+frontend/dist/
+frontend/build/
+frontend/.eslintcache
+frontend/npm-debug.log*
+frontend/yarn-debug.log*
+frontend/yarn-error.log*
+
+# 6. Global Logs
+*.log

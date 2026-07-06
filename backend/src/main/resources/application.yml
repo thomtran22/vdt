@@ -1,0 +1,32 @@
+server:
+  port: 8081
+  servlet:
+    context-path: /api
+
+spring:
+  application:
+    name: approval-system
+  datasource:
+    url: jdbc:mysql://localhost:3307/approval_db?useSSL=false&allowPublicKeyRetrieval=true&serverTimezone=UTC
+    username: approval_user
+    password: approval_password
+    driver-class-name: com.mysql.cj.jdbc.Driver
+  jpa:
+    database-platform: org.hibernate.dialect.MySQLDialect
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+    properties:
+      hibernate:
+        format_sql: true
+  servlet:
+    multipart:
+      max-file-size: 10MB
+      max-request-size: 10MB
+
+app:
+  jwt:
+    secret: 9a6747fc6259aa374ab4e1bb03074b6ec7f9b45f48b92d6e2e50529d2b2e67df
+    expiration-ms: 86400000 # 24 gi?
+  upload:
+    dir: ./uploads
